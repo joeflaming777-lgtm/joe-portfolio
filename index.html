@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,481 +8,458 @@
     <title>Joe Flaming | Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
 
-<!-- Custom Cursor -->
-<div id="cursor-dot" class="cursor-dot"></div>
-<div id="cursor-ring" class="cursor-ring"></div>
+    <!-- Custom Cursor -->
+    <div id="cursor-dot" class="cursor-dot"></div>
+    <div id="cursor-ring" class="cursor-ring"></div>
 
-<!-- Page Loader -->
-<div id="page-loader" class="page-loader">
-    <div class="loader-bar"></div>
-</div>
-
-<!-- ======================== NAVBAR ======================== -->
-<nav class="navbar anim-slide-down" id="navbar">
-    <div class="nav-brand">Joe Flaming</div>
-
-    <ul class="nav-links">
-        <li><a href="#hero">Home</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-
-    <div class="nav-hamburger">
-        <span></span>
-        <span></span>
-    </div>
-</nav>
-
-<!-- ======================== HERO ======================== -->
-<section id="hero" class="hero">
-
-    <!-- Left: Photo Panel -->
-    <div class="hero-photo anim-slide-left">
-        <img src="profile.jpeg" alt="Joe Flaming">
+    <!-- Page Loader -->
+    <div id="page-loader" class="page-loader">
+        <div class="loader-bar"></div>
     </div>
 
-    <!-- Right: Content Panel -->
-    <div class="hero-content">
-        <div class="hero-text">
-            <h1 class="hero-title anim-fade-up" style="animation-delay:0.5s">
-                <span class="title-row">
-                    My <span class="title-bar"></span>
-                </span>
-                <span class="title-big">Portfolio</span>
-            </h1>
+    <!-- ======================== NAVBAR ======================== -->
+    <nav class="navbar anim-slide-down" id="navbar">
+        <div class="nav-brand">Joe Flaming</div>
 
-            <p class="hero-desc anim-fade-up" style="animation-delay:0.75s">
-                I'm an Artificial Intelligence &amp; Data Science student who builds things that are actually useful — from AI-powered chatbots and IoT dashboards to creative browser experiments.
-            </p>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
 
-            <div class="hero-btns anim-fade-up" style="animation-delay:1s">
-                <a href="#projects" class="btn-outline">Explore Now</a>
-                <a href="#about" class="btn-play">
-                    <span class="play-circle"><i class="fas fa-play"></i></span>
-                    About Me
-                </a>
-            </div>
+        <div class="nav-hamburger">
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- ======================== HERO ======================== -->
+    <section id="hero" class="hero">
+
+        <!-- Left: Photo Panel -->
+        <div class="hero-photo anim-slide-left">
+            <img src="profile.jpeg" alt="Joe Flaming">
         </div>
 
-        <div class="page-indicator anim-fade-up" style="animation-delay:1.2s">Page | 01</div>
-    </div>
+        <!-- Right: Content Panel -->
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title anim-fade-up" style="animation-delay:0.5s">
+                    <span class="title-row">
+                        My <span class="title-bar"></span>
+                    </span>
+                    <span class="title-big">Portfolio</span>
+                </h1>
 
-</section>
+                <p class="hero-desc anim-fade-up" style="animation-delay:0.75s">
+                    I'm an Artificial Intelligence &amp; Data Science student who builds things that are actually useful
+                    — from AI-powered chatbots and IoT dashboards to creative browser experiments.
+                </p>
 
-<!-- ======================== ABOUT ======================== -->
-<section id="about" class="section reveal">
-    <span class="parallax-bg-text" data-speed="0.25">ABOUT</span>
-    <div class="section-header">
-        <span class="section-tag">// about_me</span>
-        <h2>About Me</h2>
-        <div class="section-divider"></div>
-    </div>
-
-    <div class="about-grid">
-        <div class="about-card">
-            <div class="card-timer"></div>
-            <span class="about-num">01</span>
-            <h3>Who I Am</h3>
-            <p>An AI &amp; Data Science student passionate about building intelligent systems that solve real-world problems with elegance and precision.</p>
-        </div>
-        <div class="about-card">
-            <div class="card-timer"></div>
-            <span class="about-num">02</span>
-            <h3>What I Do</h3>
-            <p>I work across Machine Learning, Computer Vision, IoT automation, and full-stack web apps — turning ideas into working products.</p>
-        </div>
-        <div class="about-card">
-            <div class="card-timer"></div>
-            <span class="about-num">03</span>
-            <h3>My Mindset</h3>
-            <p>Ship-first. I build fast, iterate faster, and always keep the end-user experience at the core of every decision I make.</p>
-        </div>
-    </div>
-</section>
-
-<!-- ======================== SKILLS ======================== -->
-<section id="skills" class="section reveal">
-    <span class="parallax-bg-text" data-speed="0.3">SKILLS</span>
-    <div class="section-header">
-        <span class="section-tag">// tech_stack</span>
-        <h2>My Skills</h2>
-        <div class="section-divider"></div>
-    </div>
-
-    <div class="skills-grid">
-
-        <div class="skill-card">
-            <div class="skill-row">
-                <span class="skill-name">Python</span>
-            </div>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-row">
-                <span class="skill-name">Artificial Intelligence</span>
-            </div>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-row">
-                <span class="skill-name">Data Science</span>
-            </div>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-row">
-                <span class="skill-name">C</span>
-            </div>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-row">
-                <span class="skill-name">C++</span>
-            </div>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-row">
-                <span class="skill-name">HTML</span>
-            </div>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-row">
-                <span class="skill-name">JavaScript</span>
-            </div>
-        </div>
-
-    </div>
-</section>
-
-
-<!-- ======================== EXPERIENCE ======================== -->
-<section id="experience" class="section reveal">
-    <span class="parallax-bg-text" data-speed="0.25">EXPERIENCE</span>
-    <div class="section-header">
-        <span class="section-tag">// experience</span>
-        <h2>Experience</h2>
-        <div class="section-divider"></div>
-    </div>
-
-    <div class="exp-list">
-
-        <!-- Main Experience Card -->
-        <div class="exp-card">
-            <div class="exp-header">
-                <div class="exp-logo">CT</div>
-                <div class="exp-info">
-                    <h3 class="exp-role">Artificial Intelligence Intern</h3>
-                    <h4 class="exp-company">Codec Technologies Pvt. Ltd.</h4>
-                    <span class="exp-duration">Duration not specified</span>
+                <div class="hero-btns anim-fade-up" style="animation-delay:1s">
+                    <a href="#projects" class="btn-outline">Explore Now</a>
+                    <a href="#about" class="btn-play">
+                        <span class="play-circle"><i class="fas fa-play"></i></span>
+                        About Me
+                    </a>
                 </div>
             </div>
-            <p class="exp-desc">
-                Worked as an Artificial Intelligence Intern where I designed and developed multiple AI-powered applications and machine learning projects. Gained hands-on experience in Python, Machine Learning, Deep Learning, Computer Vision, NLP, React, Node.js, Flask, and AI model integration while building complete end-to-end solutions.
-            </p>
-            <div class="exp-tags">
-                <span class="exp-tag">Python</span>
-                <span class="exp-tag">Flask</span>
-                <span class="exp-tag">React.js</span>
-                <span class="exp-tag">Node.js</span>
-                <span class="exp-tag">Machine Learning</span>
-                <span class="exp-tag">Deep Learning</span>
-                <span class="exp-tag">OpenCV</span>
-                <span class="exp-tag">TensorFlow</span>
-                <span class="exp-tag">PyTorch</span>
-                <span class="exp-tag">NLP</span>
-                <span class="exp-tag">Groq API</span>
-                <span class="exp-tag">HTML</span>
-                <span class="exp-tag">CSS</span>
-                <span class="exp-tag">JavaScript</span>
-            </div>
+
+            <div class="page-indicator anim-fade-up" style="animation-delay:1.2s">Page | 01</div>
         </div>
 
-        <!-- Internship Repository Card -->
-        <div class="exp-card repo-card">
-            <div class="repo-icon">
-                <i class="fab fa-github"></i>
-            </div>
-            <h3 class="repo-title">Codec Technologies Internship Projects</h3>
-            <p class="repo-desc">Explore all internship projects completed during my Artificial Intelligence Internship.</p>
-            <div class="repo-projects-list">
-                <span class="repo-project-item">MoodBot AI Chatbot</span>
-                <span class="repo-project-item">AI Tic Tac Toe</span>
-                <span class="repo-project-item">CaptionVerse</span>
-                <span class="repo-project-item">UniRec Recommendation System</span>
-                <span class="repo-project-item">FaceVerse Face Detection</span>
-            </div>
-            <a href="https://github.com/joeflaming777-lgtm/codec-internship" target="_blank" class="repo-btn">
-                <i class="fab fa-github"></i> VIEW REPOSITORY
-            </a>
+    </section>
+
+    <!-- ======================== ABOUT ======================== -->
+    <section id="about" class="section reveal">
+        <span class="parallax-bg-text" data-speed="0.25">ABOUT</span>
+        <div class="section-header">
+            <span class="section-tag">// about_me</span>
+            <h2>About Me</h2>
+            <div class="section-divider"></div>
         </div>
 
-        <!-- CodSoft Experience Card -->
-        <div class="exp-card">
-            <div class="exp-header">
-                <div class="exp-logo">CS</div>
-                <div class="exp-info">
-                    <h3 class="exp-role">Python Programming Intern</h3>
-                    <h4 class="exp-company">CodSoft</h4>
-                    <span class="exp-duration">May 2026</span>
+        <div class="about-grid">
+            <div class="about-card">
+                <div class="card-timer"></div>
+                <span class="about-num">01</span>
+                <h3>Who I Am</h3>
+                <p>An AI &amp; Data Science student passionate about building intelligent systems that solve real-world
+                    problems with elegance and precision.</p>
+            </div>
+            <div class="about-card">
+                <div class="card-timer"></div>
+                <span class="about-num">02</span>
+                <h3>What I Do</h3>
+                <p>I work across Machine Learning, Computer Vision, IoT automation, and full-stack web apps — turning
+                    ideas into working products.</p>
+            </div>
+            <div class="about-card">
+                <div class="card-timer"></div>
+                <span class="about-num">03</span>
+                <h3>My Mindset</h3>
+                <p>Ship-first. I build fast, iterate faster, and always keep the end-user experience at the core of
+                    every decision I make.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== SKILLS ======================== -->
+    <section id="skills" class="section reveal">
+        <span class="parallax-bg-text" data-speed="0.3">SKILLS</span>
+        <div class="section-header">
+            <span class="section-tag">// tech_stack</span>
+            <h2>My Skills</h2>
+            <div class="section-divider"></div>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <div class="skill-row">
+                    <span class="skill-name">Python</span>
                 </div>
             </div>
-            <p class="exp-desc">
-                Completed a project-based Python Programming Internship focused on developing practical desktop applications using Python. Built multiple real-world applications from scratch while strengthening problem-solving, object-oriented programming, GUI development, debugging, and software engineering skills. Used Git and GitHub for version control and project management while following clean coding practices.
-            </p>
-            <div class="exp-tags">
-                <span class="exp-tag">Python</span>
-                <span class="exp-tag">Tkinter</span>
-                <span class="exp-tag">JSON</span>
-                <span class="exp-tag">Object-Oriented Programming</span>
-                <span class="exp-tag">Git</span>
-                <span class="exp-tag">GitHub</span>
-                <span class="exp-tag">GUI Development</span>
-                <span class="exp-tag">Problem Solving</span>
+
+            <div class="skill-card">
+                <div class="skill-row">
+                    <span class="skill-name">Artificial Intelligence</span>
+                </div>
             </div>
+
+            <div class="skill-card">
+                <div class="skill-row">
+                    <span class="skill-name">Data Science</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-row">
+                    <span class="skill-name">C</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-row">
+                    <span class="skill-name">C++</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-row">
+                    <span class="skill-name">HTML</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-row">
+                    <span class="skill-name">JavaScript</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ======================== EXPERIENCE ======================== -->
+    <section id="experience" class="section reveal">
+        <span class="parallax-bg-text" data-speed="0.25">EXPERIENCE</span>
+        <div class="section-header">
+            <span class="section-tag">// experience</span>
+            <h2>Experience</h2>
+            <div class="section-divider"></div>
         </div>
 
-        <!-- CodSoft Repository Card -->
-        <div class="exp-card repo-card">
-            <div class="repo-icon">
-                <i class="fab fa-github"></i>
-            </div>
-            <h3 class="repo-title">CodSoft Internship Projects</h3>
-            <p class="repo-desc">Explore all Python applications developed during my CodSoft Python Programming Internship, showcasing GUI development, object-oriented programming, and practical software engineering projects.</p>
-            <div class="repo-projects-list">
-                <span class="repo-project-item">To-Do List Application</span>
-                <span class="repo-project-item">Calculator</span>
-                <span class="repo-project-item">Password Generator</span>
-                <span class="repo-project-item">Rock Paper Scissors Game</span>
-                <span class="repo-project-item">Contact Book</span>
-            </div>
-            <a href="https://github.com/joeflaming777-lgtm/CODSOFT" target="_blank" class="repo-btn">
-                <i class="fab fa-github"></i> VIEW REPOSITORY
-            </a>
-        </div>
+        <div class="exp-list">
 
-    </div>
-</section>
+            <!-- Main Experience Card -->
+            <div class="exp-card">
+                <div class="exp-header">
+                    <div class="exp-logo">CT</div>
+                    <div class="exp-info">
+                        <h3 class="exp-role">Artificial Intelligence Intern</h3>
+                        <h4 class="exp-company">Codec Technologies Pvt. Ltd.</h4>
+                        <span class="exp-duration">Duration not specified</span>
+                    </div>
+                </div>
+                <p class="exp-desc">
+                    Worked as an Artificial Intelligence Intern where I designed and developed multiple AI-powered
+                    applications and machine learning projects. Gained hands-on experience in Python, Machine Learning,
+                    Deep Learning, Computer Vision, NLP, React, Node.js, Flask, and AI model integration while building
+                    complete end-to-end solutions.
+                </p>
+                <div class="exp-tags">
+                    <span class="exp-tag">Python</span>
+                    <span class="exp-tag">Flask</span>
+                    <span class="exp-tag">React.js</span>
+                    <span class="exp-tag">Node.js</span>
+                    <span class="exp-tag">Machine Learning</span>
+                    <span class="exp-tag">Deep Learning</span>
+                    <span class="exp-tag">OpenCV</span>
+                    <span class="exp-tag">TensorFlow</span>
+                    <span class="exp-tag">PyTorch</span>
+                    <span class="exp-tag">NLP</span>
+                    <span class="exp-tag">Groq API</span>
+                    <span class="exp-tag">HTML</span>
+                    <span class="exp-tag">CSS</span>
+                    <span class="exp-tag">JavaScript</span>
+                </div>
+            </div>
 
-<!-- ======================== PROJECTS ======================== -->
-<section id="projects" class="section reveal">
-    <span class="parallax-bg-text" data-speed="0.2">WORK</span>
-    <div class="section-header">
-        <span class="section-tag">// featured_work</span>
-        <h2>Projects</h2>
-        <div class="section-divider"></div>
-    </div>
-
-    <div class="project-grid">
-
-        <div class="project-card">
-            <div class="project-img">
-                <i class="fas fa-coins"></i>
-            </div>
-            <span class="proj-num">01</span>
-            <h3>Finances App</h3>
-            <p>Personal finance tracking and management application with budgeting, expense logging and smart insights.</p>
-            <div class="project-tags">
-                <span>Python</span><span>Flask</span><span>HTML</span>
-            </div>
-            <div class="project-actions">
-                <a href="https://github.com/joeflaming777-lgtm/finance-project-" target="_blank" class="project-btn github-btn">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-                <button class="project-btn demo-btn" disabled>
-                    <i class="fas fa-external-link-alt"></i> Live Demo
-                </button>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-img">
-                <i class="fas fa-utensils"></i>
-            </div>
-            <span class="proj-num">02</span>
-            <h3>Food Ordering App</h3>
-            <p>End-to-end food ordering web app with restaurant menu browsing, cart, secure checkout, and live order status updates.</p>
-            <div class="project-tags">
-                <span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span>
-            </div>
-            <div class="project-actions">
-                <a href="https://github.com/joeflaming777-lgtm/food-ordering-app" target="_blank" class="project-btn github-btn">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-                <button class="project-btn demo-btn" disabled>
-                    <i class="fas fa-external-link-alt"></i> Live Demo
-                </button>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-img">
-                <i class="fas fa-robot"></i>
-            </div>
-            <span class="proj-num">03</span>
-            <h3>MoodBot AI Chatbot</h3>
-            <p>An AI-powered chatbot capable of answering questions using Llama models through the Groq API. Built with a React frontend and Node.js backend to deliver fast, conversational responses with a clean user interface.</p>
-            <div class="project-tags">
-                <span>React.js</span><span>Node.js</span><span>Groq API</span><span>JavaScript</span><span>HTML</span><span>CSS</span>
-            </div>
-            <div class="project-actions">
-                <a href="https://github.com/joeflaming777-lgtm" target="_blank" class="project-btn github-btn">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-                <button class="project-btn demo-btn" disabled>
-                    <i class="fas fa-external-link-alt"></i> Live Demo
-                </button>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-img">
-                <i class="fas fa-gamepad"></i>
-            </div>
-            <span class="proj-num">04</span>
-            <h3>AI Tic Tac Toe</h3>
-            <p>A modern Tic Tac Toe game featuring an AI opponent powered by the Minimax algorithm with intelligent gameplay and a clean responsive interface.</p>
-            <div class="project-tags">
-                <span>JavaScript</span><span>HTML</span><span>CSS</span><span>Minimax Algorithm</span>
-            </div>
-            <div class="project-actions">
-                <a href="https://github.com/joeflaming777-lgtm" target="_blank" class="project-btn github-btn">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-                <button class="project-btn demo-btn" disabled>
-                    <i class="fas fa-external-link-alt"></i> Live Demo
-                </button>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-img">
-                <i class="fas fa-image"></i>
-            </div>
-            <span class="proj-num">05</span>
-            <h3>CaptionVerse</h3>
-            <p>An image caption generation application that uses deep learning models to automatically generate meaningful captions for uploaded images.</p>
-            <div class="project-tags">
-                <span>Python</span><span>TensorFlow</span><span>CNN</span><span>LSTM</span><span>Flask</span>
-            </div>
-            <div class="project-actions">
-                <a href="https://github.com/joeflaming777-lgtm" target="_blank" class="project-btn github-btn">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-                <button class="project-btn demo-btn" disabled>
-                    <i class="fas fa-external-link-alt"></i> Live Demo
-                </button>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-img">
-                <i class="fas fa-thumbs-up"></i>
-            </div>
-            <span class="proj-num">06</span>
-            <h3>UniRec Recommendation System</h3>
-            <p>A recommendation engine that suggests personalised content based on user interests using machine learning algorithms and similarity techniques.</p>
-            <div class="project-tags">
-                <span>Python</span><span>Machine Learning</span><span>Pandas</span><span>Scikit-learn</span><span>Flask</span>
-            </div>
-            <div class="project-actions">
-                <a href="https://github.com/joeflaming777-lgtm" target="_blank" class="project-btn github-btn">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-                <button class="project-btn demo-btn" disabled>
-                    <i class="fas fa-external-link-alt"></i> Live Demo
-                </button>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-img">
-                <i class="fas fa-face-smile"></i>
-            </div>
-            <span class="proj-num">07</span>
-            <h3>FaceVerse Face Detection</h3>
-            <p>A real-time face detection system built using OpenCV and deep learning techniques for accurate facial recognition and detection.</p>
-            <div class="project-tags">
-                <span>Python</span><span>OpenCV</span><span>Deep Learning</span><span>Flask</span>
-            </div>
-            <div class="project-actions">
-                <a href="https://github.com/joeflaming777-lgtm" target="_blank" class="project-btn github-btn">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-                <button class="project-btn demo-btn" disabled>
-                    <i class="fas fa-external-link-alt"></i> Live Demo
-                </button>
-            </div>
-        </div>
-
-    </div>
-</section>
-
-<!-- ======================== CONTACT ======================== -->
-<section id="contact" class="section reveal">
-    <span class="parallax-bg-text" data-speed="0.28">CONTACT</span>
-    <div class="section-header">
-        <span class="section-tag">// get_in_touch</span>
-        <h2>Contact</h2>
-        <div class="section-divider"></div>
-    </div>
-
-    <div class="contact-wrapper">
-
-        <div class="contact-info">
-            <h3>Let's Build Something Great Together</h3>
-            <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of something meaningful.</p>
-            <a href="mailto:joeflaming777@gmail.com" class="contact-email">
-                <i class="fas fa-envelope"></i> joeflaming777@gmail.com
-            </a>
-            <div class="contact-socials">
-                <a href="https://www.linkedin.com/in/joe-flaming-970111386/" target="_blank" class="soc-link" aria-label="LinkedIn">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://github.com/joeflaming777-lgtm" target="_blank" class="soc-link" aria-label="GitHub">
+            <!-- Internship Repository Card -->
+            <div class="exp-card repo-card">
+                <div class="repo-icon">
                     <i class="fab fa-github"></i>
-                </a>
-                <a href="https://www.instagram.com/j_o_e____07/" target="_blank" class="soc-link" aria-label="Instagram">
-                    <i class="fab fa-instagram"></i>
+                </div>
+                <h3 class="repo-title">Codec Technologies Internship Projects</h3>
+                <p class="repo-desc">Explore all internship projects completed during my Artificial Intelligence
+                    Internship.</p>
+                <a href="https://github.com/joeflaming777-lgtm" target="_blank" class="repo-btn">
+                    <i class="fab fa-github"></i> View Repository
                 </a>
             </div>
+
+        </div>
+    </section>
+
+    <!-- ======================== PROJECTS ======================== -->
+    <section id="projects" class="section reveal">
+        <span class="parallax-bg-text" data-speed="0.2">WORK</span>
+        <div class="section-header">
+            <span class="section-tag">// featured_work</span>
+            <h2>Projects</h2>
+            <div class="section-divider"></div>
         </div>
 
-        <form class="contact-form" id="contactForm">
-            <div class="form-field">
-                <label>Your Name</label>
-                <input type="text" placeholder="Joe Flaming" required>
-            </div>
-            <div class="form-field">
-                <label>Your Email</label>
-                <input type="email" placeholder="hello@example.com" required>
-            </div>
-            <div class="form-field">
-                <label>Message</label>
-                <textarea rows="4" placeholder="Tell me about your project..." required></textarea>
-            </div>
-            <button type="submit" class="submit-btn" id="sendBtn">
-                Send Message <i class="fas fa-arrow-right"></i>
-            </button>
-        </form>
+        <div class="project-grid">
 
-    </div>
-</section>
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-coins"></i>
+                </div>
+                <span class="proj-num">01</span>
+                <h3>Finances App</h3>
+                <p>Personal finance tracking and management application with budgeting, expense logging and smart
+                    insights.</p>
+                <div class="project-tags">
+                    <span>Python</span><span>Flask</span><span>HTML</span>
+                </div>
+                <div class="project-actions">
+                    <a href="https://github.com/joeflaming777-lgtm/finance-project-" target="_blank"
+                        class="project-btn github-btn">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <button class="project-btn demo-btn" disabled>
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </button>
+                </div>
+            </div>
 
-<!-- ======================== FOOTER ======================== -->
-<footer class="footer">
-    <span class="footer-left">© 2025 Joe Flaming. All rights reserved.</span>
-    <span class="footer-right">AI &amp; Data Science</span>
-</footer>
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <span class="proj-num">02</span>
+                <h3>Food Ordering App</h3>
+                <p>End-to-end food ordering web app with restaurant menu browsing, cart, secure checkout, and live order
+                    status updates.</p>
+                <div class="project-tags">
+                    <span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span>
+                </div>
+                <div class="project-actions">
+                    <a href="https://github.com/joeflaming777-lgtm/food-ordering-app" target="_blank"
+                        class="project-btn github-btn">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <button class="project-btn demo-btn" disabled>
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </button>
+                </div>
+            </div>
 
-<script src="logic.js"></script>
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <span class="proj-num">03</span>
+                <h3>MoodBot AI Chatbot</h3>
+                <p>An AI-powered chatbot capable of answering questions using Llama models through the Groq API. Built
+                    with a React frontend and Node.js backend to deliver fast, conversational responses with a clean
+                    user interface.</p>
+                <div class="project-tags">
+                    <span>React.js</span><span>Node.js</span><span>Groq
+                        API</span><span>JavaScript</span><span>HTML</span><span>CSS</span>
+                </div>
+                <div class="project-actions">
+                    <a href="https://github.com/joeflaming777-lgtm" target="_blank" class="project-btn github-btn">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <button class="project-btn demo-btn" disabled>
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </button>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-gamepad"></i>
+                </div>
+                <span class="proj-num">04</span>
+                <h3>AI Tic Tac Toe</h3>
+                <p>A modern Tic Tac Toe game featuring an AI opponent powered by the Minimax algorithm with intelligent
+                    gameplay and a clean responsive interface.</p>
+                <div class="project-tags">
+                    <span>JavaScript</span><span>HTML</span><span>CSS</span><span>Minimax Algorithm</span>
+                </div>
+                <div class="project-actions">
+                    <a href="https://github.com/joeflaming777-lgtm" target="_blank" class="project-btn github-btn">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <button class="project-btn demo-btn" disabled>
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </button>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-image"></i>
+                </div>
+                <span class="proj-num">05</span>
+                <h3>CaptionVerse</h3>
+                <p>An image caption generation application that uses deep learning models to automatically generate
+                    meaningful captions for uploaded images.</p>
+                <div class="project-tags">
+                    <span>Python</span><span>TensorFlow</span><span>CNN</span><span>LSTM</span><span>Flask</span>
+                </div>
+                <div class="project-actions">
+                    <a href="https://github.com/joeflaming777-lgtm" target="_blank" class="project-btn github-btn">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <button class="project-btn demo-btn" disabled>
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </button>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-thumbs-up"></i>
+                </div>
+                <span class="proj-num">06</span>
+                <h3>UniRec Recommendation System</h3>
+                <p>A recommendation engine that suggests personalised content based on user interests using machine
+                    learning algorithms and similarity techniques.</p>
+                <div class="project-tags">
+                    <span>Python</span><span>Machine
+                        Learning</span><span>Pandas</span><span>Scikit-learn</span><span>Flask</span>
+                </div>
+                <div class="project-actions">
+                    <a href="https://github.com/joeflaming777-lgtm" target="_blank" class="project-btn github-btn">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <button class="project-btn demo-btn" disabled>
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </button>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-face-smile"></i>
+                </div>
+                <span class="proj-num">07</span>
+                <h3>FaceVerse Face Detection</h3>
+                <p>A real-time face detection system built using OpenCV and deep learning techniques for accurate facial
+                    recognition and detection.</p>
+                <div class="project-tags">
+                    <span>Python</span><span>OpenCV</span><span>Deep Learning</span><span>Flask</span>
+                </div>
+                <div class="project-actions">
+                    <a href="https://github.com/joeflaming777-lgtm" target="_blank" class="project-btn github-btn">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <button class="project-btn demo-btn" disabled>
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======================== CONTACT ======================== -->
+    <section id="contact" class="section reveal">
+        <span class="parallax-bg-text" data-speed="0.28">CONTACT</span>
+        <div class="section-header">
+            <span class="section-tag">// get_in_touch</span>
+            <h2>Contact</h2>
+            <div class="section-divider"></div>
+        </div>
+
+        <div class="contact-wrapper">
+
+            <div class="contact-info">
+                <h3>Let's Build Something Great Together</h3>
+                <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of something
+                    meaningful.</p>
+                <a href="mailto:joeflaming777@gmail.com" class="contact-email">
+                    <i class="fas fa-envelope"></i> joeflaming777@gmail.com
+                </a>
+                <div class="contact-socials">
+                    <a href="https://www.linkedin.com/in/joe-flaming-970111386/" target="_blank" class="soc-link"
+                        aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/joeflaming777-lgtm" target="_blank" class="soc-link"
+                        aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.instagram.com/j_o_e____07/" target="_blank" class="soc-link"
+                        aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-field">
+                    <label>Your Name</label>
+                    <input type="text" placeholder="Joe Flaming" required>
+                </div>
+                <div class="form-field">
+                    <label>Your Email</label>
+                    <input type="email" placeholder="hello@example.com" required>
+                </div>
+                <div class="form-field">
+                    <label>Message</label>
+                    <textarea rows="4" placeholder="Tell me about your project..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn" id="sendBtn">
+                    Send Message <i class="fas fa-arrow-right"></i>
+                </button>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="footer">
+        <span class="footer-left">© 2025 Joe Flaming. All rights reserved.</span>
+        <span class="footer-right">AI &amp; Data Science</span>
+    </footer>
+
+    <script src="logic.js"></script>
 </body>
+
 </html>
