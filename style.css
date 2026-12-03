@@ -1193,6 +1193,18 @@ body {
     opacity: 0.5;
 }
 
+a.demo-btn {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--white);
+    cursor: pointer;
+    opacity: 1;
+}
+
+a.demo-btn:hover {
+    background: var(--white);
+    color: #111;
+}
+
 /* ===============================
    RESPONSIVE
 ================================ */
