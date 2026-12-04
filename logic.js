@@ -1,40 +1,7 @@
 /* =========================================================
    LOGIC.JS — Premium portfolio transitions
-   Clip reveal · Char-by-char text · Parallax · Cursor
+   Clip reveal · Char-by-char text · Parallax
 ========================================================= */
-
-// ══════════════════════════════════════════════════════════
-// 1. CUSTOM MAGNETIC CURSOR
-// ══════════════════════════════════════════════════════════
-const cursorDot  = document.getElementById('cursor-dot');
-const cursorRing = document.getElementById('cursor-ring');
-
-let mouseX = 0, mouseY = 0;
-let ringX  = 0, ringY  = 0;
-
-document.addEventListener('mousemove', (e) => {
-    mouseX = e.clientX;
-    mouseY = e.clientY;
-    cursorDot.style.left = mouseX + 'px';
-    cursorDot.style.top  = mouseY + 'px';
-});
-
-// Smooth ring follows with lag
-function animateCursor() {
-    ringX += (mouseX - ringX) * 0.12;
-    ringY += (mouseY - ringY) * 0.12;
-    cursorRing.style.left = ringX + 'px';
-    cursorRing.style.top  = ringY + 'px';
-    requestAnimationFrame(animateCursor);
-}
-animateCursor();
-
-// Cursor scale on hover of interactive elements
-document.querySelectorAll('a, button, .project-card, .about-card, .skill-card').forEach(el => {
-    el.addEventListener('mouseenter', () => cursorRing.classList.add('expanded'));
-    el.addEventListener('mouseleave', () => cursorRing.classList.remove('expanded'));
-});
-
 
 // ══════════════════════════════════════════════════════════
 // 2. CHARACTER-BY-CHARACTER TEXT REVEAL
