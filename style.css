@@ -552,7 +552,7 @@ body {
    SKILLS
 ================================ */
 #skills {
-    background: #141414;
+    background: var(--darker);
     border-top: 1px solid var(--border);
 }
 
@@ -565,7 +565,7 @@ body {
 
 .skill-card {
     padding: 38px 36px;
-    background: #141414;
+    background: var(--darker);
     display: flex;
     flex-direction: column;
     gap: 18px;
@@ -573,7 +573,7 @@ body {
     cursor: default;
 }
 
-.skill-card:hover { background: #1c1c1c; }
+.skill-card:hover { background: #151515; }
 
 .skill-row {
     display: flex;
@@ -610,7 +610,7 @@ body {
    PROJECTS
 ================================ */
 #projects {
-    background: var(--darker);
+    background: #141414;
     border-top: 1px solid var(--border);
 }
 
@@ -623,7 +623,7 @@ body {
 
 .project-card {
     padding: 52px 44px;
-    background: var(--darker);
+    background: #141414;
     position: relative;
     overflow: hidden;
     cursor: default;
@@ -641,7 +641,7 @@ body {
     transition: width 0.5s ease;
 }
 
-.project-card:hover { background: #151515; }
+.project-card:hover { background: #1c1c1c; }
 .project-card:hover::after { width: 100%; }
 
 .proj-num {
